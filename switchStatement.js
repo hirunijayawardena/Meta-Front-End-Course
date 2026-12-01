@@ -37,7 +37,7 @@ switch(light){
     case "green":
         console.log("Drive");
         break;
-    case "orange":
+    case "Yellow":
         console.log("Get ready");
         break;
     case "red" :
